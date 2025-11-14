@@ -9,8 +9,8 @@ export const InputContainer=styled.div`
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding-top: 64px;
-    width: 600px;
+    padding: 64px 16px 0 16px;
+    max-width: 600px;
     margin: 0 auto;
 `
 export const StyledInput= styled.input`
